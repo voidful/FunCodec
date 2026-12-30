@@ -2,6 +2,8 @@
 
 This project is still working on progress. To make FunCodec better, please let me know your concerns and feel free to comment them in the `Issues` part.
 
+Select one [recipe](egs) and keep its sample rate, model configuration and checkpoint together. When comparing code rates, encode the same interval and report both the number of frames and the number of codes per frame. [Codec package](funcodec) · [Dependencies](requirements.txt)
+
 ## News
 - 2023.12.22 🎉🎉: We release the training and inference recipes for LauraTTS as well as pre-trained models. 
 [LauraTTS](https://arxiv.org/abs/2310.04673) is a powerful codec-based zero-shot text-to-speech synthesizer, 
